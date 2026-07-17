@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:## Main Goal\n\nTo create a detailed schedule for your internship day tomorrow.\n\n## Secondary Goals\n\n*   To ensure you are well-prepared and organized for your internship.\n*   To maximize productivity and make the most of your time during the internship.\n*   To reduce potential anxiety or uncertainty about the day's activities.\n\n## Explanation\n\nThe user's primary objective is to receive a structured\, time-based plan for their internship day. This schedule is intended to serve as a guide\, helping them navigate their tasks and responsibilities efficiently. Underlying this request is a desire to feel prepared\, organized\, and confident\, ensuring they can effectively contribute and learn during their internship experience.
+DURATION:PT1H
+DTSTART:20260717T111314Z
+SUMMARY:Agentic AI Goal
+UID:5af13760-7ffd-4adc-b283-16673b103f90@5af1.org
+END:VEVENT
+END:VCALENDAR
